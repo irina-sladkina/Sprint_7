@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+.venv/
+venv/
+
+.idea/
+.vscode/
+
+.env
+
+.DS_Store
+Thumbs.db
+
+allure_results/
